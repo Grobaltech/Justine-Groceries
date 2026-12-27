@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@theme { --color-leaf: #81c408; --color-sun: #ffb524; --color-ink: #45595b; }
+body { @apply bg-slate-50 text-ink; font-family: 'Open Sans', sans-serif; }
+h1, h2 { font-family: Raleway, sans-serif; }
+input, select { @apply w-full min-w-0 rounded-full border border-slate-300 bg-white px-4 py-2; }
+button { @apply rounded-full bg-leaf px-4 py-2 font-semibold text-slate-900 disabled:opacity-50; }
