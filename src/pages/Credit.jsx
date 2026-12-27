@@ -1,7 +1,7 @@
 import { db, run, ugx } from '../lib/supabase'
 import { Card, useData, useAction } from '../components/ui'
 export default function Credit() {
-  const [rows,refresh]=useData(()=>run(db.from('grocery_balances').select().order('balance',{ascending:false}))
+  const [rows,refresh]=useData(()=>run(db.from('grocery_balances').select().order('balance',{ascending:false})))
   const [busy,act]=useAction()
   const submit=fn=>async e=>{e.preventDefault();const form=e.target;const f=Object.fromEntries(new FormData(form));if(await act(()=>run(fn(f)))){form.reset();refresh()}}
   return <>
