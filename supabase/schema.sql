@@ -83,4 +83,4 @@ select c.id,c.name,c.phone,
 from public.grocery_customers c;
 grant select,insert,update,delete on public.grocery_profiles,public.grocery_products,public.grocery_customers,public.grocery_sales,public.grocery_sale_items,public.grocery_payments,public.grocery_stock_moves to authenticated;
 grant select on public.grocery_balances to authenticated;
-grant usage,select on all sequences in schema public to authenticated;
+grant usage,select on sequence public.grocery_sale_items_id_seq to authenticated;
